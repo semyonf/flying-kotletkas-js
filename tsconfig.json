@@ -6,10 +6,16 @@
     "preserveConstEnums": true,
     "allowJs": true,
     "alwaysStrict": true,
-    "target": "es6",
+    "target": "ES2015",
+    "module": "ES2015",
     "lib": [
-      "es6",
+      "ES2015",
       "dom"
-    ]
+    ],
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true
   }
 }
